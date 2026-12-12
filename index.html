@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NaRye Studio Desktop — central creative suite shell.">
+  <title>NaRye Studio Desktop</title>
+  <link rel="icon" href="assets/ns-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="desktop-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/ns-icon.svg" alt="NaRye Studios N S monogram" class="brand-mark">
+        <div>
+          <p class="eyebrow">NaRye Studios</p>
+          <h1>Creative Desktop</h1>
+        </div>
+      </div>
+      <div class="status">Studio Workspace</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">Welcome</p>
+      <h2>Your creative ecosystem, in one place.</h2>
+      <p>Enter an area below. Individual NaRye projects can be connected here as they are developed.</p>
+    </section>
+
+    <section class="areas" aria-label="NaRye Studio Desktop areas">
+      <button class="area-card" data-area="Iyo">
+        <span class="area-number">01</span><span class="area-title">Iyo</span><span class="area-detail">Writing &amp; author identity</span>
+      </button>
+      <button class="area-card" data-area="NaRye Studios">
+        <span class="area-number">02</span><span class="area-title">NaRye Studios</span><span class="area-detail">Creative suite</span>
+      </button>
+      <button class="area-card" data-area="Gemini Sun Gemini Moon">
+        <span class="area-number">03</span><span class="area-title">Gemini Sun Gemini Moon</span><span class="area-detail">Astrology &amp; Axis Praxis</span>
+      </button>
+      <button class="area-card" data-area="NaRye Legacy">
+        <span class="area-number">04</span><span class="area-title">NaRye Legacy</span><span class="area-detail">Family &amp; education</span>
+      </button>
+      <button class="area-card" data-area="NaRye Vault">
+        <span class="area-number">05</span><span class="area-title">NaRye Vault</span><span class="area-detail">Private archive</span>
+      </button>
+      <button class="area-card" data-area="NaRye Professional">
+        <span class="area-number">06</span><span class="area-title">NaRye Professional</span><span class="area-detail">Business &amp; professional tools</span>
+      </button>
+    </section>
+
+    <section class="workspace" id="workspace" aria-live="polite">
+      <div>
+        <p class="eyebrow">Selected area</p>
+        <h3 id="selected-area">Choose an area</h3>
+        <p id="selected-description">The central shell is ready. Connected projects will appear here as they are added.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>NaRye Studios</span>
+      <span>Desktop Shell · v0.1</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
