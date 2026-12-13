@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NaRye Studio Launcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="launcher">
+    <header class="launcher-head">
+      <button class="back" type="button" onclick="location.href='index.html'">← NaRye Studio</button>
+      <div>
+        <p class="eyebrow">Applications</p>
+        <h1>Studio Launcher</h1>
+      </div>
+    </header>
+
+    <section class="app-grid" aria-label="NaRye applications">
+      <button class="app-card" data-app="Iyo" data-path="iyo/">
+        <span class="app-index">01</span><strong>Iyo</strong><small>Writing &amp; author workspace</small>
+      </button>
+      <button class="app-card" data-app="NaRye Form" data-status="Coming soon">
+        <span class="app-index">02</span><strong>NaRye Form</strong><small>Coming soon</small>
+      </button>
+      <button class="app-card" data-app="NaRye DAW" data-status="Coming soon">
+        <span class="app-index">03</span><strong>NaRye DAW</strong><small>Coming soon</small>
+      </button>
+      <button class="app-card" data-app="NaRye AI" data-status="Coming soon">
+        <span class="app-index">04</span><strong>NaRye AI</strong><small>Coming soon</small>
+      </button>
+      <button class="app-card" data-app="Astro Praxis" data-status="Coming soon">
+        <span class="app-index">05</span><strong>Astro Praxis</strong><small>Coming soon</small>
+      </button>
+      <button class="app-card" data-app="NaRye Song Generator" data-status="Coming soon">
+        <span class="app-index">06</span><strong>NaRye Song Generator</strong><small>Coming soon</small>
+      </button>
+    </section>
+
+    <p class="launcher-note" id="launcher-note">Select an application.</p>
+  </main>
+  <script src="launcher.js"></script>
+</body>
+</html>
