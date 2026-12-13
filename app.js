@@ -21,3 +21,7 @@ document.querySelectorAll(".area-card").forEach(card=>{
     description.textContent=descriptions[area]||"Connected projects will appear here as they are added.";
   });
 });
+
+import { initDesktop } from "./core/desktop.js";
+
+initDesktop();
