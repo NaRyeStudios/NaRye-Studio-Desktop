@@ -6,11 +6,17 @@ const descriptions={
   "NaRye Vault":"A private space for archives, protected works, and internal materials.",
   "NaRye Professional":"Business, professional services, operations, and studio infrastructure."
 };
+
 const selected=document.getElementById("selected-area");
 const description=document.getElementById("selected-description");
+
 document.querySelectorAll(".area-card").forEach(card=>{
   card.addEventListener("click",()=>{
     const area=card.dataset.area;
+    if(area==="Iyo"){
+      window.location.href="iyo/";
+      return;
+    }
     selected.textContent=area;
     description.textContent=descriptions[area]||"Connected projects will appear here as they are added.";
   });
