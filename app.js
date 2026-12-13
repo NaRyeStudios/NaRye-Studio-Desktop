@@ -22,6 +22,4 @@ document.querySelectorAll(".area-card").forEach(card=>{
   });
 });
 
-import { initDesktop } from "./core/desktop.js";
-
-initDesktop();
+import("./core/desktop.js").then(({ initDesktop }) => initDesktop());
